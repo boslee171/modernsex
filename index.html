@@ -1,0 +1,58 @@
+<html>
+
+    <head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+
+        <script type="text/javascript">
+        
+            const queryString = window.location.search;
+            var siteNum = Math.random();
+            const urlParams = new URLSearchParams(queryString);
+            const pid = urlParams.get('pid');
+
+            if (pid == 1) {
+
+                document.location = "https://moderndaysexualman.org/sma/72hours.php";
+
+            } else if (pid == 2) {
+
+                document.location = "https://modernsex.pay.clickbank.net/?cbitems=21"
+
+            } else if (pid == 3) {
+
+            document.location = "https://moderndaysexualman.org/video"
+
+            } else {
+         
+                if (screen.width <= 767) {
+                    if (siteNum < 0.25) {
+                        document.location = "https://moderndaysexualman.org/n/mobile";
+                    } else if (siteNum >= 0.25) {
+                        document.location = "https://moderndaysexualman.org/n/mobile/";
+                    // } else if (siteNum >= 0.333 && siteNum <= 0.5) {
+                    //     document.location = "https://moderndaysexualman.org/";
+                    }
+                } else if (screen.width > 767) {      
+                    if (siteNum < 0.25) {
+                        document.location = "https://moderndaysexualman.org/n/desktop";
+                    } else if (siteNum >= 0.25) {
+                        document.location = "https://moderndaysexualman.org/n/desktop";
+                    // } else if (siteNum >= 0.333 && siteNum <= 0.666) {
+                    //     document.location = "https://moderndaysexualman.org/m";
+                    }
+            
+                }
+
+            }
+
+        </script>
+    
+    </head>
+
+</html>
